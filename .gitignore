@@ -1,0 +1,9 @@
+input.txt
+input*.txt
+
+.aoc-session
+.env
+
+/bin/
+*.test
+*.out
