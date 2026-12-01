@@ -3,15 +3,12 @@ package main
 
 import (
 	"container/heap"
-	"fmt"
 
 	"github.com/jamieyoung5/advent-of-code/internal/aoc"
 )
 
 func main() {
-	input := aoc.Input()
-	fmt.Println("Part 1:", part1(input))
-	fmt.Println("Part 2:", part2(input))
+	aoc.Solve(part1, part2)
 }
 
 func part1(input string) int {
@@ -29,7 +26,7 @@ func solve(input string, less func(a, b Element) bool) int {
 		counts[aoc.Atoi(row)]++
 	}
 
-	h := &Heap[Element]{items: make([]Element, 0, 3+1), less: less}
+	h := &Heap[Element]{items: make([]Element, 0, 4), less: less}
 	for num, count := range counts {
 		heap.Push(h, Element{num: num, count: count})
 		if h.Len() > 3 {
@@ -41,6 +38,7 @@ func solve(input string, less func(a, b Element) bool) int {
 	for _, e := range h.items {
 		product *= e.num
 	}
+
 	return product
 }
 

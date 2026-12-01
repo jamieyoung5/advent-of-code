@@ -2,15 +2,11 @@
 package main
 
 import (
-	"fmt"
-
 	"github.com/jamieyoung5/advent-of-code/internal/aoc"
 )
 
 func main() {
-	input := aoc.Input()
-	fmt.Println("Part 1:", part1(input))
-	fmt.Println("Part 2:", part2(input))
+	aoc.Solve(part1, part2)
 }
 
 func part1(input string) int {
