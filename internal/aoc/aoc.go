@@ -12,9 +12,6 @@ import (
 
 func Input() string { return readInput(2) }
 
-// readInput reads input.txt from the directory of the source file `skip`
-// frames up the stack (0 is readInput itself, so 2 is the caller of Input or
-// Solve).
 func readInput(skip int) string {
 	_, file, _, ok := runtime.Caller(skip)
 	if !ok {

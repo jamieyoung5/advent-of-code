@@ -9,6 +9,7 @@ require (
 	github.com/browserutils/sqlite3 v0.0.2 // indirect
 	github.com/godbus/dbus/v5 v5.2.2 // indirect
 	github.com/gonuts/binary v0.2.0 // indirect
+	github.com/jamieyoung5/gostrc v1.3.0 // indirect
 	github.com/keybase/go-keychain v0.0.1 // indirect
 	github.com/pierrec/lz4/v4 v4.1.26 // indirect
 	github.com/zalando/go-keyring v0.2.7 // indirect
