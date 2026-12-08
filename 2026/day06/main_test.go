@@ -3,10 +3,14 @@ package main
 import "testing"
 
 // Paste the puzzle's example input here.
-const example = ``
+const example = `4--9--2
+|  |  |
+1--6--5
+|  |  |
+3--8--7`
 
 func TestPart1(t *testing.T) {
-	if got, want := part1(example), 0; got != want {
+	if got, want := part1(example), 6; got != want {
 		t.Errorf("part1(example) = %d, want %d", got, want)
 	}
 }
